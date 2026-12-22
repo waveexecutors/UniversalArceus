@@ -625,7 +625,6 @@ local module = {
             Camera = workspace.CurrentCamera
             if Camera then Camera.FieldOfView = value end
         end)
-        lightingToggle(cameraPage, "Wide FOV Preset", "Set camera field of view to 110", "Brightness", Lighting.Brightness)
         addToggle(cameraPage, "Wide FOV", "Set field of view to 110", function(on)
             Camera = workspace.CurrentCamera
             if Camera then Camera.FieldOfView = on and 110 or 70 end
