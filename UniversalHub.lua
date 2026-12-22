@@ -13,7 +13,7 @@
 ]]
 
 local LIBRARY_URL = "https://raw.githubusercontent.com/SPDM-Team/ArceusX-V3-Scripts/main/ArceusUI.lua"
-local LOGO_URL = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPOSITORY/main/UniversalHub.png"
+local LOGO_URL = "https://raw.githubusercontent.com/waveexecutors/UniversalArceus/refs/heads/main/UniversalHub.png"
 local HUB_TITLE = "Universal Hub <font color='rgb(255,70,190)'>|</font> Rayfield Port"
 
 local Players = game:GetService("Players")
